@@ -1,16 +1,16 @@
 # Python / Backend
-**/.venv/
-**/venv/
-**/__pycache__/
+backend/venv/
+backend/venv/
+backend/__pycache__/
 *.pyc
-**/.env/
+backend/.env
 *.db
 
 # Node / Frontend
-**/node_modules/
+frontend/node_modules/
 dist/
 *.log
-**/.env.local
+Node/.env.local
 
 # Editors / OS
 .vscode/

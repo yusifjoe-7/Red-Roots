@@ -30,3 +30,57 @@ flowchart TD
     C --> E{Choose Again}
     E --> F[Ending A]
     E --> G[Ending B]
+```
+### API Response
+
+The backend reconstructs the stored nodes and options into a nested JSON structure before returning the story to the frontend.
+
+```json
+{
+  "id": "story-1",
+  "title": "Example Story",
+  "story": {
+    "id": "node-1",
+    "view": "You wake up in a mysterious place...",
+    "options": [
+      {
+        "value": "Explore the forest",
+        "nextNode": {
+          "id": "node-2",
+          "view": "You enter the forest..."
+        }
+      }
+    ]
+  }
+}
+```
+
+This structure allows the frontend to navigate through the story without needing to understand the underlying database relationships.
+
+## 🎮 Frontend Experience
+ 
+- Browse available stories and jump directly into reading.
+- Navigate through branching story paths based on your choices.
+- Move backward through previously visited nodes using a stack-based navigation system.
+- Custom SVG moon illustration as part of the visual background.
+ 
+## 🏗️ Tech Stack
+ 
+### Backend
+ 
+- Python
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
+ 
+### Frontend
+ 
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+ 
+---
+ 
+A project exploring interactive storytelling, relational data modeling, and dynamic API response construction.
+ 
